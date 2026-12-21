@@ -191,3 +191,9 @@ The default is `gemini-4-hydrogen`, and it can be changed with `RESEARCH_MODEL`.
 ## License
 
 No license has been added. Choose a license deliberately before accepting external contributions or distributing the project as open source.
+
+## Screenshots
+
+![Home](screenshots/ss.png)
+![Results](screenshots/ss1.png)
+![Report](screenshots/ss2.png)
